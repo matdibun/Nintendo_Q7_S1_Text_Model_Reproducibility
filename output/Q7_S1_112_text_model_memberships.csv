@@ -1,0 +1,113 @@
+app_id,Title,Technology category,TF-IDF cluster,LSI cluster,NMF topic
+16/377791,Game controller,Motion + haptic (combined),0,3,3
+17/023757,"GAME SYSTEM, STORAGE MEDIUM HAVING STORED THEREIN GAME PROGRAM, INFORMATION PROCESSING APPARATUS, AND GAME PROCESSING METHOD",Motion + haptic (combined),2,2,3
+15/422775,Game controller,Haptic feedback,0,3,4
+15/584395,"STORAGE MEDIUM HAVING STORED THEREIN INFORMATION PROCESSING PROGRAM, INFORMATION PROCESSING APPARATUS, INFORMATION PROCESSING SYSTEM, AND INFORMATION PROCESSING METHOD",Haptic feedback,3,1,2
+15/295290,Game controller and game system,Motion / inertial input,2,2,3
+15/729798,"Storage medium having stored therein information processing program, information processing system, information processing apparatus, and information processing method",Haptic feedback,3,1,2
+19/395298,"METHOD, INFORMATION PROCESSING SYSTEM, AND ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA",Motion / inertial input,2,2,5
+19/327190,"ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA HAVING STORED THEREIN A PROGRAM CAUSING A COMPUTER TO PERFORM INFORMATION PROCESSING WHEN EXECUTED BY ONE OR MORE PROCESSORS, AN INFORMATION PROCESSING SYSTEM, COMPUTER IMPLEMENTED METHOD",Optical / position input,2,2,5
+15/638554,"INFORMATION PROCESSING SYSTEM, INFORMATION PROCESSING APPARATUS, STORAGE MEDIUM HAVING STORED THEREIN INFORMATION PROCESSING PROGRAM, AND INFORMATION PROCESSING METHOD",Haptic feedback,3,1,2
+15/726688,"Information processing system, non-transitory storage medium having information processing program stored therein, information processing apparatus, and information processing method",Motion + haptic (combined),1,2,3
+15/987261,"NON-TRANSITORY STORAGE MEDIUM HAVING STORED THEREIN GAME PROGRAM, INFORMATION PROCESSING APPARATUS, INFORMATION PROCESSING SYSTEM, AND INFORMATION PROCESSING METHOD",Haptic feedback,2,2,3
+17/006843,Game controller,Haptic feedback,0,3,4
+19/408032,"ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA, COMPUTER-IMPLEMENTED METHOD, AND INFORMATION PROCESSING SYSTEM",Motion / inertial input,2,2,5
+15/947493,"INFORMATION PROCESSING APPARATUS, STORAGE MEDIUM HAVING STORED THEREIN INFORMATION PROCESSING PROGRAM, INFORMATION PROCESSING SYSTEM, AND INFORMATION PROCESSING METHOD",Haptic feedback,2,3,1
+15/799374,"INFORMATION PROCESSING APPARATUS, STORAGE MEDIUM HAVING STORED THEREIN INFORMATION PROCESSING PROGRAM, INFORMATION PROCESSING SYSTEM, AND INFORMATION PROCESSING METHOD",Haptic feedback,2,3,1
+15/987344,"INFORMATION PROCESSING SYSTEM, NON-TRANSITORY STORAGE MEDIUM HAVING STORED THEREIN INFORMATION PROCESSING PROGRAM, INFORMATION PROCESSING APPARATUS, AND INFORMATION PROCESSING METHOD",Haptic feedback,0,3,3
+19/307249,"INFORMATION PROCESSING METHOD, SYSTEM, AND ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA",Motion / inertial input,2,2,5
+15/616100,Techniques for variable vibration waveform generation based on number of controllers,Haptic feedback,3,1,2
+16/752944,"Information processing system, storage medium storing information processing program, information processing method and information processing apparatus",Haptic feedback,3,3,2
+15/696536,"GAME SYSTEM, GAME APPARATUS, STORAGE MEDIUM HAVING STORED THEREIN GAME PROGRAM, AND GAME PROCESSING METHOD",Motion / inertial input,2,2,3
+15/726708,"Information processing system, non-transitory storage medium having information processing program stored therein, information processing apparatus, and information processing method",Haptic feedback,3,2,2
+19/370146,"COMPUTER-IMPLEMENTED METHOD, GAME SYSTEM, AND ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA HAVING GAME PROGRAM STORED THEREIN",Motion + haptic (combined),2,2,5
+15/584409,"Gaming device, gaming system, non-transitory storage medium having stored therein gaming program, and swing input determination method",Motion / inertial input,2,2,3
+16/587687,"Game system, game processing method, storage medium having stored therein game program, game apparatus, and game controller",Motion / inertial input,2,2,3
+19/371718,"METHOD, SYSTEM, AND ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA",Motion / inertial input,2,2,5
+15/401730,"Communication system, apparatus and method",Motion / inertial input,2,3,5
+19/352802,"INFORMATION PROCESSING METHOD, SYSTEM, AND ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA",Motion / inertial input,2,2,5
+15/632612,Video game using dual motion sensing controllers,Motion / inertial input,1,3,1
+15/431946,"Vibration generation system, storage medium having stored therein vibration generation program, and vibration generation method",Haptic feedback,3,1,2
+15/487803,Training instrument and input device,Load / force input,0,3,4
+15/986011,"Game system, storage medium having stored therein game program, game apparatus, and game processing method",Haptic feedback,3,1,3
+15/446280,"Vibration control system, vibration output apparatus, storage medium having stored therein vibration output program, and vibration output method",Haptic feedback,3,1,2
+15/178904,System and method for detecting moment of impact and/or strength of a swing based on accelerometer data,Motion / inertial input,2,3,5
+15/725601,"Game system, non-transitory storage medium having stored therein game program, information processing apparatus, and game control method",Haptic feedback,3,2,2
+15/829153,"Game system, game program, information processing device, and information processing method",Haptic feedback,2,2,3
+19/354998,"COMPUTER-IMPLEMENTED METHOD, GAME SYSTEM, AND ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA HAVING STORED THEREIN GAME PROGRAM",Optical / position input,2,2,5
+16/018470,"GAME SYSTEM, ACCESSORY, STORAGE MEDIUM HAVING STORED THEREIN GAME PROGRAM, AND GAME PROCESSING METHOD",Motion / inertial input,2,2,3
+16/244933,Game controller calibration and game system using game controller,Motion / inertial input,0,3,3
+19/081643,"ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA HAVING STORED THEREIN A PROGRAM CAUSING A COMPUTER TO PERFORM INFORMATION PROCESSING WHEN EXECUTED BY ONE OR MORE PROCESSORS, AN INFORMATION PROCESSING SYSTEM, COMPUTER IMPLEMENTED METHOD",Optical / position input,2,2,5
+15/987178,"Information processing system, non-transitory storage medium having stored therein information processing program, information processing apparatus, and information processing method",Haptic feedback,2,2,3
+15/724478,"Game system, non-transitory storage medium having stored therein game program, game apparatus, and game method",Haptic feedback,3,2,3
+15/645099,SYSTEM AND METHOD FOR DETECTING MOMENT OF IMPACT AND/OR STRENGTH OF A SWING BASED ON ACCELEROMETER DATA,Motion / inertial input,2,3,5
+15/828998,"GAME SYSTEM, GAME PROGRAM, INFORMATION PROCESSING DEVICE, AND INFORMATION PROCESSING METHOD",Motion + haptic (combined),2,2,3
+15/623821,"Game system, method, and non-transitory computer-readable storage medium with executable game program stored thereon, which can provide vibration to user",Haptic feedback,2,2,3
+15/656240,"Vibration control system, vibration control method, and non-transitory computer-readable storage medium with executable vibration control program stored thereon",Haptic feedback,3,1,2
+15/444786,"Vibration control system, method and apparatus with game controller",Haptic feedback,3,1,2
+15/656222,"Vibration control system, vibration control method, and non-transitory computer-readable storage medium with executable vibration control program stored thereon",Haptic feedback,3,1,2
+16/057484,"COMMUNICATION SYSTEM, APPARATUS AND METHOD",Motion / inertial input,2,3,5
+15/360751,Systems and methods for control device including a movement detector,Motion / inertial input,2,3,1
+15/725569,"Game system, non-transitory storage medium having stored therein game program, information processing apparatus, and game control method",Motion + haptic (combined),2,2,3
+19/000202,"VIBRATION CONTROL SYSTEM, NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA, METHOD, AND GAME CONTROLLER",Haptic feedback,3,1,2
+19/407368,"ONE OR MORE NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA HAVING INSTRUCTIONS STORED THEREIN, COMPUTER-IMPLEMENTED METHOD, AND INFORMATION PROCESSING SYSTEM",Optical / position input,2,2,5
+16/814348,"COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING GAME PROGRAM STORED THEREIN, GAME SYSTEM, GAME APPARATUS CONTROL METHOD, AND GAME APPARATUS",Motion / inertial input,2,2,5
+16/890874,"Storage medium having stored thereon information processing program, and information processing device",Motion / inertial input,1,3,1
+19/382398,APPARATUS AND METHOD,Load / force input,0,3,4
+16/749104,"Information processing system, storage medium storing information processing program, information processing apparatus, and information processing method",Load / force input,1,0,1
+16/783439,"Storage medium, game system, game apparatus and game controlling method",Haptic feedback,0,2,3
+16/595936,"NON-TRANSITORY STORAGE MEDIUM HAVING STORED THEREIN GAME PROGRAM, GAME APPARATUS, GAME SYSTEM, AND GAME METHOD",Haptic feedback,2,2,3
+17/859571,"SPORT GAME SYSTEM, COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING STORED THEREIN SPORT GAME PROGRAM, SPORT GAME APPARATUS, AND SPORT GAME PROCESSING METHOD",Motion / inertial input,2,2,3
+15/720137,"GAME SYSTEM, GAME DEVICE, STORAGE MEDIUM STORING GAME PROGRAM, AND GAME PROCESS METHOD",Motion / inertial input,2,2,3
+17/941397,"INFORMATION PROCESSING SYSTEM, COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING INFORMATION PROCESSING PROGRAM STORED THEREIN, INFORMATION PROCESSING APPARATUS, AND INFORMATION PROCESSING METHOD",Motion / inertial input,2,2,1
+16/139263,"GAME SYSTEM, GAME DEVICE, STORAGE MEDIUM STORING GAME PROGRAM, AND GAME PROCESS METHOD",Motion / inertial input,2,2,3
+15/600902,"GAME APPARATUS, STORAGE MEDIUM, GAME CONTROLLING METHOD AND GAME SYSTEM",Motion / inertial input,2,2,3
+19/000163,"VIBRATION CONTROL SYSTEM, NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA, AND METHOD",Haptic feedback,3,1,2
+16/429283,"Information processing apparatus, non-transitory computer-readable storage medium having stored therein information processing program, information processing system, and information processing method",Motion / inertial input,2,2,5
+19/000183,"VIBRATION CONTROL SYSTEM, NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA, AND METHOD",Haptic feedback,3,1,2
+17/231109,"INFORMATION PROCESSING APPARATUS, NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM HAVING STORED THEREIN INFORMATION PROCESSING PROGRAM, INFORMATION PROCESSING SYSTEM, AND INFORMATION PROCESSING METHOD",Motion / inertial input,2,2,5
+19/000001,"TEMPERATURE ESTIMATION SYSTEM, NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM, AND TEMPERATURE ESTIMATION METHOD",Haptic feedback,3,3,2
+17/481422,"Information processing system, storage medium storing information processing program, information processing apparatus, and information processing method",Load / force input,1,0,1
+17/941359,"COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING INFORMATION PROCESSING PROGRAM STORED THEREIN, INFORMATION PROCESSING APPARATUS, INFORMATION PROCESSING METHOD, AND INFORMATION PROCESSING SYSTEM",Motion / inertial input,2,2,3
+19/175459,"NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM HAVING GAME PROGRAM STORED THEREIN, GAME SYSTEM, AND GAME PROCESSING METHOD",Haptic feedback,2,2,3
+18/999854,"SYSTEM, NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM, INFORMATION PROCESSING METHOD, AND CALIBRATION METHOD",Haptic feedback,3,1,2
+19/000137,"VIBRATION CONTROL SYSTEM, NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIA, AND METHOD",Haptic feedback,3,1,2
+19/239311,"INFORMATION PROCESSING SYSTEM, ENCODING DEVICE, DECODING DEVICE, AND NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM",Haptic feedback,3,1,2
+15/862726,"Vibration control system, vibration control apparatus and vibration control method",Haptic feedback,3,1,2
+18/999872,"INFORMATION PROCESSING METHOD, COMPUTER SYSTEM, AND NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM",Haptic feedback,3,1,2
+19/175978,"COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING GAME PROGRAM STORED THEREIN, GAME PROCESSING METHOD, GAME SYSTEM, AND GAME APPARATUS",Motion / inertial input,2,2,3
+16/749245,"INFORMATION PROCESSING SYSTEM, STORAGE MEDIUM STORING INFORMATION PROCESSING PROGRAM, INFORMATION PROCESSING APPARATUS, AND INFORMATION PROCESSING METHOD",Load / force input,1,0,1
+16/054158,"Information processing system, storage medium having stored therein information processing program, information processing method, and information processing apparatus",Optical / position input,1,3,3
+15/867785,"Vibration control system, vibration control apparatus, storage medium and vibration control method",Haptic feedback,3,1,2
+15/695169,SPATIALLY-CORRELATED MULTI-DISPLAY HUMAN-MACHINE INTERFACE,Optical / position input,2,3,5
+15/010256,Video game using dual motion sensing controllers,Motion / inertial input,1,3,3
+17/941475,"COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING GAME PROGRAM STORED THEREIN, GAME SYSTEM, GAME APPARATUS, AND GAME PROCESSING METHOD",Motion / inertial input,2,2,3
+17/521372,SPATIALLY-CORRELATED HUMAN-MACHINE INTERFACE,Optical / position input,2,3,5
+15/854107,"VIBRATION CONTROL SYSTEM, VIBRATION CONTROL APPARATUS, STORAGE MEDIUM AND VIBRATION CONTROL METHOD",Haptic feedback,0,3,4
+16/424733,"Storage medium having stored therein information processing program, information processing apparatus, information processing system, and information processing method",Motion + haptic (combined),2,2,3
+15/084747,"Storage medium having stored therein vibration signal generation program, vibration signal generation system, vibration signal generation apparatus, vibration signal generation method, and storage medium having stored therein data output program",Haptic feedback,3,1,2
+18/805511,VIBRATION CONTROL SYSTEM,Haptic feedback,3,1,2
+17/681043,VIBRATION CONTROL SYSTEM,Haptic feedback,3,1,2
+15/724466,"Game system, non-transitory storage medium having stored therein game program, game apparatus, and game method",Haptic feedback,3,2,3
+14/995494,"Storage medium having stored therein vibration signal generation program, vibration generation apparatus, vibration generation system, and vibration signal generation method",Haptic feedback,3,1,2
+15/597533,"Game system, game apparatus, storage medium having game program stored thereon, operation determination method, and information processing apparatus",Motion / inertial input,2,2,3
+17/495844,"Information processing system, storage medium storing information processing program, information processing apparatus, and information processing method",Load / force input,1,0,1
+15/217776,Computer readable storage medium having game program stored thereon and game apparatus,Motion / inertial input,1,2,1
+18/399126,"COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING STORED THEREIN GAME PROGRAM, GAME APPARATUS, AND GAME PROCESSING METHOD",Motion / inertial input,2,2,3
+18/399238,"Non-transitory computer-readable storage medium having game program stored therein, game processing system, game processing apparatus, and game processing method",Motion / inertial input,2,2,3
+17/939346,"Information processing system, non-transitory computer-readable storage medium having stored therein information processing program, information processing apparatus, and information processing method",Motion / inertial input,2,2,3
+15/587671,"Game apparatus, storage medium having game program stored thereon, game system, and game processing method",Motion / inertial input,2,2,3
+16/751894,"INFORMATION PROCESSING SYSTEM, STORAGE MEDIUM STORING INFORMATION PROCESSING PROGRAM, INFORMATION PROCESSING APPARATUS, AND INFORMATION PROCESSING METHOD",Load / force input,1,0,1
+15/677144,"GAME APPARATUS, STORAGE MEDIUM HAVING GAME PROGRAM STORED THEREON, GAME SYSTEM, AND GAME PROCESSING METHOD",Motion / inertial input,2,2,3
+19/287095,"NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM HAVING GAME PROGRAM STORED THEREIN, GAME PROCESSING METHOD, AND SYSTEM",Optical / position input,2,2,5
+16/745884,"Information processing system, information processing apparatus, storage medium having information processing program stored therein, and information processing method",Load / force input,2,3,1
+15/207592,STORAGE MEDIUM STORING A LOAD DETECTING PROGRAM AND LOAD DETECTING APPARATUS,Load / force input,0,3,4
+19/060003,SHOOTING GAME SYSTEM AND ENTERTAINMENT FACILITY,Optical / position input,2,3,3
+15/635463,Methods and apparatus for using illumination marks for spatial pointing,Optical / position input,2,3,3
+15/180337,Methods and apparatus for using illumination marks for spatial pointing,Optical / position input,2,3,3
+17/107188,Training instrument and input device,Load / force input,0,3,4
+16/582327,Training instrument and input device,Load / force input,0,3,4
+15/959311,Accessory and information processing system,Optical / position input,0,3,4
+16/531269,Accessory and information processing system,Optical / position input,0,3,4
+15/661276,"INFORMATION PROCESSING SYSTEM, CASE, AND CARDBOARD MEMBER",Optical / position input,0,3,4
+15/345812,"INFORMATION PROCESSING SYSTEM, INFORMATION PROCESSING APPARATUS, AND COMPUTER-READABLE NON-TRANSITORY STORAGE MEDIUM HAVING STORED THEREIN INFORMATION PROCESSING PROGRAM",Optical / position input,2,3,3

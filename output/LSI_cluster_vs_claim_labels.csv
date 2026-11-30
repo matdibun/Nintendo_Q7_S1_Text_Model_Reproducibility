@@ -1,0 +1,5 @@
+LSI cluster,Haptic feedback,Motion / inertial input,Optical / position input,Load / force input,Motion + haptic (combined)
+0,0,0,0,5,0
+1,23,0,0,0,0
+2,11,28,5,0,6
+3,8,9,10,6,1

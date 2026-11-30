@@ -1,0 +1,5 @@
+TF-IDF cluster,Haptic feedback,Motion / inertial input,Optical / position input,Load / force input,Motion + haptic (combined)
+0,5,1,3,5,1
+1,0,4,1,5,1
+2,8,32,11,1,5
+3,29,0,0,0,0
